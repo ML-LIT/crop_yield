@@ -5,7 +5,7 @@
   </p>
 
   <p>
-    <a href="YOUR_LIVE_WEBSITE_URL_HERE" target="_blank">
+    <a href="https://sites.google.com/view/krishi-jal/full-page-embed" target="_blank">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Web_App-10b981?style=for-the-badge" alt="Live Demo" />
     </a>
     <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
