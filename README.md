@@ -32,7 +32,7 @@
 <blockquote>
   <p>
     🚀 <strong>Explore the Interactive Web Application:</strong>
-    <a href="YOUR_LIVE_WEBSITE_URL_HERE" target="_blank"><strong>YOUR_LIVE_WEBSITE_URL_HERE</strong></a>
+    <a href="https://sites.google.com/view/krishi-jal/full-page-embed" target="_blank"><strong>YOUR_LIVE_WEBSITE_URL_HERE</strong></a>
   </p>
   <p>
     <em>(Replace <code>YOUR_LIVE_WEBSITE_URL_HERE</code> in both places above and in the top badge with your live deployment link.)</em>
